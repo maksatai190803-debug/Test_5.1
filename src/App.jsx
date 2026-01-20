@@ -1,10 +1,10 @@
-import QuizContainer from "./components/QuizContainer";
+import TodoList from "./components/TodoList/TodoList"
 
 function App() {
 
   return (
     <div>
-      <QuizContainer />
+      <TodoList/>
     </div>
   );
 }
